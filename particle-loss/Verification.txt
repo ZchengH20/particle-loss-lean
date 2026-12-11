@@ -1,0 +1,26 @@
+Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)
+mathlib db584cd6d46c92f209a44c0f1c829460d327499d (local precompiled dependencies)
+PASS ParticleLoss/LossProfile.lean
+PASS ParticleLoss/QuantumCertificates.lean
+PASS ParticleLoss/ExampleSix.lean
+PASS ParticleLoss.lean
+PASS Audit.lean
+'ParticleLoss.covered_downward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParticleLoss.block_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParticleLoss.exact_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParticleLoss.covering_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParticleLoss.packing_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParticleLoss.single_loss_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParticleLoss.restriction_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParticleLoss.hybrid_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParticleLoss.product_mixture_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParticleLoss.coherence_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParticleLoss.det_coherenceBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParticleLoss.not_posSemidef_of_coherenceBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParticleLoss.correlated_transpose_not_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParticleLoss.purity_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParticleLoss.endpoint_discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParticleLoss.endpoint_eigenvalue_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParticleLoss.Six.each_pair_has_one_site' depends on axioms: [propext, Quot.sound]
+'ParticleLoss.Six.each_site_has_a_pair' depends on axioms: [propext, Quot.sound]
+'ParticleLoss.Six.covered_iff' depends on axioms: [propext, Quot.sound]
